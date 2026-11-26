@@ -1,0 +1,21 @@
+SMART AI STUDIO V15 — বর্তমান অবস্থা
+
+প্রস্তুত:
+- V15 web app frontend
+- Node/Express backend starter
+- server-side API key configuration pattern
+- PWA manifest/service worker
+- Capacitor Android wrapper configuration starter
+- Bengali privacy policy ও terms draft
+- এই release kit: deploy guide, Android guide, store listing draft, QA checklist
+
+এখনও করা হয়নি:
+- কোনো hosting account-এ deploy
+- live domain/HTTPS যাচাই
+- API key configure বা live generation test
+- production security/privacy audit
+- Android Studio দিয়ে APK/AAB build ও signing
+- Play Console submission/review
+
+গুরুত্বপূর্ণ:
+এটি starter project, live service বা প্রকাশিত Android app নয়। প্রকাশের আগে সব checklist সম্পন্ন এবং বাস্তব device-এ পরীক্ষা করা জরুরি।
