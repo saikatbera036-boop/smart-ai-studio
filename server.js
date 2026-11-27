@@ -12,7 +12,7 @@ const MODEL = process.env.OPENAI_IMAGE_MODEL || "gpt-image-2.6-flare";
 app.disable("x-powered-by");
 app.use(helmet({ contentSecurityPolicy: false }));
 app.use(express.json({ limit: "1mb" }));
-app.use(express.static(path.join(__dirname, "public"), { extensions: ["html"] }));
+app.use(express.static(__dirname, { extensions: ["html"] }));
 
 app.get("/api/health", (_req, res) => res.json({ ok: true, service: "Smart AI Studio" }));
 
